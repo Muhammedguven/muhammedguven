@@ -67,32 +67,6 @@
     "googleUrl": "https://play.google.com/store/apps/details?id=com.kolapps.omnitrix"
   },
   {
-    "slug": "justicetrix",
-    "name": "Justicetrix",
-    "category": "Games",
-    "collection": "watch",
-    "country": "us",
-    "language": "en",
-    "availability": null,
-    "appleId": "6747299746",
-    "googlePlayId": "com.kolapps.justicetrix",
-    "appleUrl": "https://apps.apple.com/us/app/justicetrix-super-heroes/id6747299746",
-    "googleUrl": "https://play.google.com/store/apps/details?id=com.kolapps.justicetrix"
-  },
-  {
-    "slug": "avantrix",
-    "name": "Avantrix",
-    "category": "Games",
-    "collection": "watch",
-    "country": "us",
-    "language": "en",
-    "availability": null,
-    "appleId": "6746368675",
-    "googlePlayId": "com.kolapps.avantrix",
-    "appleUrl": "https://apps.apple.com/us/app/avantrix-super-heroes/id6746368675",
-    "googleUrl": "https://play.google.com/store/apps/details?id=com.kolapps.avantrix"
-  },
-  {
     "slug": "watchx",
     "name": "WatchX",
     "category": "Social",
@@ -156,18 +130,5 @@
     "googlePlayId": "com.kolapps.multitime",
     "appleUrl": null,
     "googleUrl": "https://play.google.com/store/apps/details?id=com.kolapps.multitime"
-  },
-  {
-    "slug": "watchemon",
-    "name": "Watchemon",
-    "category": "Games",
-    "collection": "watch",
-    "country": "us",
-    "language": "en",
-    "availability": null,
-    "appleId": null,
-    "googlePlayId": "com.kolapps.Watchemon",
-    "appleUrl": null,
-    "googleUrl": "https://play.google.com/store/apps/details?id=com.kolapps.Watchemon"
   }
 ]

@@ -25,7 +25,7 @@ test('review links cannot inject protocols or arbitrary hosts',()=>{
 test('catalog rejects wrong market and missing app data',async()=>{
  const configs=JSON.parse(await fs.readFile('data/apps.json','utf8'));
  const data=JSON.parse(await fs.readFile('data/catalog.json','utf8'));
- assert.equal(validateCatalog(data,configs).apps.length,13);
+ assert.equal(validateCatalog(data,configs).apps.length,10);
  data.apps.find(a=>a.slug==='testy').stores.google.country='us';
  assert.throws(()=>validateCatalog(data,configs),/Invalid testy/);
 });
