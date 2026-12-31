@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T21:27:24.592Z",
+  "generatedAt": "2026-12-31T11:11:47.779Z",
   "apps": [
     {
       "slug": "vocards",
@@ -30,9 +30,9 @@
           "updated": "2026-07-26T18:45:36Z",
           "released": "2026-01-07",
           "releaseNotes": "Introducing Match Mode!\n\nLearn faster by matching words with their meanings through our brand-new interactive game mode.",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "screenshot",
@@ -122,9 +122,9 @@
           "updated": "2026-11-14T23:01:10.000Z",
           "released": "2025-12-29",
           "releaseNotes": "Introducing Match Mode! 🎉\n\nLearn faster by matching words with their meanings through our brand-new interactive game mode.",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "icon",
@@ -201,131 +201,9 @@
           "updated": "2026-10-03T16:07:39Z",
           "released": "2024-11-20",
           "releaseNotes": "- Tüm sınavlar için puan ve tahmini sıralama hesaplama özelliği eklendi.\n- Artık daha önce kaydettiğiniz sınavlar için de puan ve sıralama hesaplaması yapabilirsiniz.\n- Performans iyileştirmeleri ve hata düzeltmeleri.",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
-          "reviews": [
-            {
-              "id": "13432494695",
-              "author": "lux017",
-              "title": "beklentinin altında",
-              "text": "özellikle öğrencilere yönelik bir uygulama neden sağlaması gereken hizmet için satın alım içeriyor? hayal kırıklığı",
-              "rating": 2,
-              "date": "2025-11-23T09:33:27-07:00",
-              "url": "https://apps.apple.com/tr/app/yks-kpss-deneme-takip-testy/id6738379731",
-              "country": "tr",
-              "language": "tr"
-            },
-            {
-              "id": "13076423635",
-              "author": "Merhanns",
-              "title": "Muazzam devamı gelsin...",
-              "text": "Süper bir takip uygulaması olmuş ellerine sağlık. İhtiyaçtan doğmuş belli :) Yalnız bu istatistiklerin pdf şeklinde dışa aktarımı olursa muhteşem olacaktır. \nBir de günlük soru takibi uygulaması bekliyorum senden...yaparsan fevkalade our. :) günlük şu kadar soru, haftalık şu kadar, aylık şu kadar soru doğrusu yanlışı bu kadar dese yeter ;)  umudum var kardeş bekliyorum :)",
-              "rating": 5,
-              "date": "2025-08-29T17:28:12-07:00",
-              "url": "https://apps.apple.com/tr/app/yks-kpss-deneme-takip-testy/id6738379731",
-              "country": "tr",
-              "language": "tr"
-            },
-            {
-              "id": "12025934395",
-              "author": "efedmr17",
-              "title": "Gayet başarılı",
-              "text": "deneme hedeflerınızı ve netlerınızı kolayca gırebiliyorsunuz",
-              "rating": 5,
-              "date": "2024-12-04T12:44:55-07:00",
-              "url": "https://apps.apple.com/tr/app/yks-kpss-deneme-takip-testy/id6738379731",
-              "country": "tr",
-              "language": "tr"
-            },
-            {
-              "id": "12009676355",
-              "author": "Ayşenur Bayraktar",
-              "title": "Kullanışlı",
-              "text": "Yaptığım denemeleri takip etmek istiyordum. Birkaç uygulama indirmiştim ama en çok bu işime yaradı. Teşekkürler",
-              "rating": 5,
-              "date": "2024-11-30T07:55:43-07:00",
-              "url": "https://apps.apple.com/tr/app/yks-kpss-deneme-takip-testy/id6738379731",
-              "country": "tr",
-              "language": "tr"
-            },
-            {
-              "id": "12001404805",
-              "author": "pelingul",
-              "title": "Oldukça verimli",
-              "text": "Böyle bir uygulamaya ihtiyacım vardı arayüzünü çok beğendim",
-              "rating": 5,
-              "date": "2024-11-28T05:43:35-07:00",
-              "url": "https://apps.apple.com/tr/app/yks-kpss-deneme-takip-testy/id6738379731",
-              "country": "tr",
-              "language": "tr"
-            },
-            {
-              "id": "11986257908",
-              "author": "ozaanj",
-              "title": "5 PUAN DEĞİL 5 BİN PUANLIK UYGULAMA.",
-              "text": "Deneme için hedeflerimi belirledim haftaya hedeflerime ulaşmayı planlıyorum inşallah olur uygulama çok iyi hocam elinize sağlık,kolay gelsin.",
-              "rating": 5,
-              "date": "2024-11-24T04:04:23-07:00",
-              "url": "https://apps.apple.com/tr/app/yks-kpss-deneme-takip-testy/id6738379731",
-              "country": "tr",
-              "language": "tr"
-            },
-            {
-              "id": "11979570373",
-              "author": "danielcimbom",
-              "title": "Harika ve Faydalı 🤩🤩🤩",
-              "text": "“Deneme sınavlarınızı düzenli bir şekilde takip etmek ve başarı grafiğinizi gözlemlemek için mükemmel bir uygulama! Kullanıcı dostu arayüzü sayesinde sınav sonuçlarınızı kolayca kaydedebilir, analiz edebilir ve gelişiminizi adım adım izleyebilirsiniz. Hem öğrenciler hem de veliler için büyük bir kolaylık sağlıyor. Başarıya giden yolda disiplinli bir rehber arayanlara şiddetle tavsiye ederim!”",
-              "rating": 5,
-              "date": "2024-11-22T10:17:57-07:00",
-              "url": "https://apps.apple.com/tr/app/yks-kpss-deneme-takip-testy/id6738379731",
-              "country": "tr",
-              "language": "tr"
-            },
-            {
-              "id": "11975525578",
-              "author": "Meorbag",
-              "title": "Harika uygulama",
-              "text": "Çok iyi uygulama, netlerimi takip etmeme ve arttırmama çok yardımcı oldu",
-              "rating": 5,
-              "date": "2024-11-21T08:36:24-07:00",
-              "url": "https://apps.apple.com/tr/app/yks-kpss-deneme-takip-testy/id6738379731",
-              "country": "tr",
-              "language": "tr"
-            },
-            {
-              "id": "11975348436",
-              "author": "Biri yardım etsin bana",
-              "title": "Kullanışlı",
-              "text": "Harika , umarım yakında sorular eklenir tadından yenmez.",
-              "rating": 5,
-              "date": "2024-11-21T07:40:48-07:00",
-              "url": "https://apps.apple.com/tr/app/yks-kpss-deneme-takip-testy/id6738379731",
-              "country": "tr",
-              "language": "tr"
-            },
-            {
-              "id": "11975312587",
-              "author": "SinyorBoss",
-              "title": "Başarılı",
-              "text": "Kendinize çalışma takvimi oluşturmak için ideal bi uygulama",
-              "rating": 5,
-              "date": "2024-11-21T07:29:27-07:00",
-              "url": "https://apps.apple.com/tr/app/yks-kpss-deneme-takip-testy/id6738379731",
-              "country": "tr",
-              "language": "tr"
-            },
-            {
-              "id": "11974175138",
-              "author": "YigitK06",
-              "title": "Mükemmel!",
-              "text": "KPSS’ye hazırlanıyorum, bu uygulama en büyük yardımcılarımdan biri oldu. Geliştiricinin ellerine sağlık!",
-              "rating": 5,
-              "date": "2024-11-21T00:44:08-07:00",
-              "url": "https://apps.apple.com/tr/app/yks-kpss-deneme-takip-testy/id6738379731",
-              "country": "tr",
-              "language": "tr"
-            }
-          ],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
+          "reviews": [],
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "screenshot",
@@ -415,7 +293,7 @@
           "updated": "2026-10-02T21:35:40.000Z",
           "released": "2024-11-17",
           "releaseNotes": "🎉 Tüm sınavlar için puan ve tahmini sıralama hesaplama özelliği eklendi.\n\n📚 Artık daha önce kaydettiğiniz sınavlar için de puan ve sıralama hesaplaması yapabilirsiniz.\n\n🚀 Performans iyileştirmeleri ve hata düzeltmeleri.",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [
             {
               "id": "932704f5-212d-4285-a893-795a915130b3",
@@ -968,7 +846,7 @@
               "language": "tr"
             }
           ],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "icon",
@@ -1085,9 +963,9 @@
           "updated": "2026-08-01T05:16:22Z",
           "released": "2026-04-08",
           "releaseNotes": "- Added new stamp styles.\n- Introduced stamp filters.\n- Added the ability to set a background image from the gallery.\nImplemented performance improvements.",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "screenshot",
@@ -1171,7 +1049,7 @@
           "updated": "2026-07-25T14:59:00.000Z",
           "released": "2026-03-29",
           "releaseNotes": "- Added new stamp styles.\n- Introduced stamp filters.\n- Added the ability to set a background image from the gallery.\nImplemented performance improvements.",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [
             {
               "id": "3102aee3-dec0-4435-96f8-86462c24f2b0",
@@ -1207,7 +1085,7 @@
               "language": "en"
             }
           ],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "icon",
@@ -1306,9 +1184,9 @@
           "updated": "2026-10-09T08:27:35Z",
           "released": "2026-10-09",
           "releaseNotes": "",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "screenshot",
@@ -1404,9 +1282,9 @@
           "updated": "2026-10-02T22:12:14.000Z",
           "released": "2026-09-27",
           "releaseNotes": "Sketch Watch turns your Wear OS watch into a simple drawing and note-taking canvas.\n\n• Draw and sketch directly on your watch  \n• Choose different colors and brush sizes  \n• Use the eraser and undo tools  \n• Automatically save your sketches  \n• View, rename, and delete saved sketches  \n• Export and share your creations\n\nStart sketching right from your wrist!",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "icon",
@@ -1496,146 +1374,101 @@
           "language": "en",
           "url": "https://apps.apple.com/us/app/omnitrix-simulator-pro/id6741732766",
           "title": "Omnitrix Simulator Pro",
-          "description": "Omnitrix Simulator Pro\n\nExperience the ultimate Omnitrix Simulator on your Apple Watch! Transform between powerful alien heroes with smooth animations, immersive sound effects, and an intuitive interface designed specifically for watchOS.\n\nWhether you're a longtime fan of alien transformations or simply looking for a fun smartwatch experience, Omnitrix Simulator Pro delivers fast, responsive gameplay right on your wrist.\n\nFeatures\n\n• Transform into multiple alien heroes instantly\n\n• Beautiful transformation animations\n\n• Realistic sound effects and haptic feedback\n\n• Smooth and optimized watchOS performance\n\n• Multiple backgrounds to customize your experience\n\n• Secret pattern mode with hidden transformations\n\n• Easy swipe and Digital Crown navigation\n\n• Lightweight design with low battery usage\n\n• Regular updates with new heroes and features\n\nDiscover the hidden pattern system by long-pressing a hero, then enter the secret sequence:\n\nLeft - Left - Right - Right - Left - Left\n\nUnlock special transformations and enjoy an even more immersive simulator experience.\n\nDesigned exclusively for Apple Watch, Omnitrix Simulator Pro combines smooth performance, responsive controls, and stunning visuals into one of the most complete transformation simulators available.\n\nIf you enjoy alien adventures, transformation simulators, sci-fi experiences, smartwatch games, or interactive animations, Omnitrix Simulator Pro is made for you.\n\nDownload now and start transforming!",
+          "description": "Omnitrix Simulator Pro\n\nExplore the Omnitrix in 3D on iPhone or play right on your wrist with Apple Watch. Swipe through your alien lineup, tap to transform, and see each dial come to life.\n\nWhether you're a longtime fan of alien transformations or simply looking for a fun smartwatch experience, Omnitrix Simulator Pro delivers fast, responsive gameplay right on your wrist.\n\nFeatures\n\n• Transform into multiple alien heroes instantly\n\n• Beautiful transformation animations\n\n• Realistic sound effects and haptic feedback\n\n• Smooth and optimized watchOS performance\n\n• Customizable dial colors\n\n• Secret pattern mode with hidden transformations\n\n• Easy swipe and Digital Crown navigation\n\n• Rotate and zoom in on the 3D watch on iPhone\n\n• Regular updates with new heroes and features\n\nDiscover the hidden pattern system by long-pressing a hero, then enter the secret sequence:\n\nLeft - Left - Right - Right - Left - Left - Right - Right\n\nUnlock special transformations and enjoy an even more immersive simulator experience.\n\nDesigned for iPhone and Apple Watch, Omnitrix Simulator Pro combines smooth performance, responsive controls, and stunning visuals into one of the most complete transformation simulators available.\n\nIf you enjoy alien adventures, transformation simulators, sci-fi experiences, smartwatch games, or interactive animations, Omnitrix Simulator Pro is made for you.\n\nDownload now and start transforming!",
           "summary": "",
           "rating": 3.1,
           "ratingCount": 10,
           "installs": null,
-          "version": "2.7",
-          "updated": "2026-07-16T23:22:19Z",
+          "version": "2.8",
+          "updated": "2026-12-31T05:24:44Z",
           "released": "2025-02-12",
-          "releaseNotes": "Fix some bugs and improve performance",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
-          "reviews": [
-            {
-              "id": "13710936436",
-              "author": "Justin Adkins",
-              "title": "Do not buy this app (scam) (updated!)",
-              "text": "You pay $6.99 and it’s actually made with good quality and you think, oh ok I guess that’s why. Except the fact they don’t tell you that alien force, omniverse, and villains are behind a pay wall. Alien force is $2.99, villains are $4.99. Dude, we paid $6 for the freaking app, don’t be greedy. I wanted to say that for the aliens I did use, it was great. Except the entire, after one alien, you have to restart the entire thing. Really should just be able to change into aliens non stop. If you actually do care about your product and I’m not sure because I’ve seen you comment on what little reviews are here, I’d take down the pay walls and fix the issue of having to restart it after every alien. If you absolutely and I mean absolutely! Have to need more money from us, try some sort of alien dlc, like aliens from different universes Ben can turn into like goku or Superman, make your app stand out, but I would only suggest making that dlc 99 cents. (Update: they responded that they are working to fix the restart mechanic so that’s a great start. However for the other items their comment was very around the bush when it came to the micro transactions which gives me little hope of them making that cheaper or completely removing them. I suggest people stand clear for how the app stands right now this app is just a $7 button and there are other apps that do it better, cheaper, or even for free.)",
-              "rating": 1,
-              "date": "2026-02-03T22:37:21-07:00",
-              "url": "https://apps.apple.com/us/app/omnitrix-simulator-pro/id6741732766",
-              "country": "us",
-              "language": "en"
-            },
-            {
-              "id": "13003166922",
-              "author": "Moises Germain",
-              "title": "Version of Apple Watch",
-              "text": "Can u make it where the series 3 gets it I bought it I didn’t know I couldn’t use it",
-              "rating": 5,
-              "date": "2025-08-11T07:47:16-07:00",
-              "url": "https://apps.apple.com/us/app/omnitrix-simulator-pro/id6741732766",
-              "country": "us",
-              "language": "en"
-            },
-            {
-              "id": "12819214151",
-              "author": "Neillerr",
-              "title": "Kid loves this",
-              "text": "He does wish that it would go back to green screen after transforming back from red screen. Instead of having to hit start on menu page each time.",
-              "rating": 4,
-              "date": "2025-06-26T05:19:35-07:00",
-              "url": "https://apps.apple.com/us/app/omnitrix-simulator-pro/id6741732766",
-              "country": "us",
-              "language": "en"
-            },
-            {
-              "id": "12586026878",
-              "author": "Dillan43",
-              "title": "Would not recommend",
-              "text": "I wish it was more accurate to the show and I also don’t like that you have to swipe the screen instead of using the crown if it was more accurate to the show and had modes like master control and cheaper it would be great",
-              "rating": 2,
-              "date": "2025-04-25T16:05:10-07:00",
-              "url": "https://apps.apple.com/us/app/omnitrix-simulator-pro/id6741732766",
-              "country": "us",
-              "language": "en"
-            }
-          ],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "releaseNotes": "Explore your Omnitrix in 3D on iPhone. Rotate the watch, zoom in, and tap the dial to play.\n\n• Discover redesigned Classic, Alien Force, and Reboot dials.\n• Swipe through your aliens and enjoy new transformation effects and sounds on iPhone and Apple Watch.\n• Watch Real Life transformations play inside the dial.",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
+          "reviews": [],
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "screenshot",
               "device": "unspecified",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/26/d1/e826d1ac-3af6-a1a6-e827-dd9067793d1f/Gemini_Generated_Image_829os9829os9829o_2__U00282_U0029.png/739x1600bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-1a1030b2b701add4.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/39/be/1339bec0-f7c7-d312-5113-d15b9f1f8233/Gemini_Generated_Image_829os9829os9829o_2__U00282_U0029.png/739x1600bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-c5c3d6b4b443d2c2.webp"
             },
             {
               "kind": "screenshot",
               "device": "unspecified",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/ff/1f/3eff1f53-6f53-bf8d-ade4-fd17584e0241/Gemini_Generated_Image_t999z3t999z3t999_2__U00281_U0029.png/739x1600bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-f8ffb176a0bd3a77.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/04/70/930470df-3a03-0f37-0968-c32d72d8e1ec/Gemini_Generated_Image_t999z3t999z3t999_2__U00281_U0029.png/739x1600bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-7bd17b5ceae547a1.webp"
             },
             {
               "kind": "screenshot",
               "device": "unspecified",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/29/a4/fb29a49d-26da-7985-3c26-165e02412e7a/Gemini_Generated_Image_5385wd5385wd5385_2.png/739x1600bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-f6b6ac14bfc15f4e.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/05/09/1d0509e2-5cc5-a6c6-3c39-240ef6b2cc42/Gemini_Generated_Image_5385wd5385wd5385_2.png/739x1600bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-6fd7feef362e415a.webp"
             },
             {
               "kind": "screenshot",
               "device": "watch",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/b8/07/9fb80706-8604-4727-8e72-524cb07b9671/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-10_at_12.16.57.png/410x502bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-ceaac494ce3f3f5b.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/47/1a/95471a68-8163-8bc6-2cba-80babe9b3533/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-10_at_12.16.57.png/410x502bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-716ecb8add521b33.webp"
             },
             {
               "kind": "screenshot",
               "device": "watch",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/85/c6/1285c6d6-6251-233e-328e-a36812e2bde2/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-18_at_16.39.08.png/410x502bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-647314ab5a8086d5.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/2f/f6/9f2ff652-2809-dbbe-b1c6-542f90363deb/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-18_at_16.39.08.png/410x502bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-9d9f29363663dd7b.webp"
             },
             {
               "kind": "screenshot",
               "device": "watch",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/a0/bb/58a0bbc2-6a18-6233-e695-d3302718adc7/Simulator_Screenshot_-_Apple_Watch_Ultra_3__U002849mm_U0029_-_2026-04-18_at_14.53.37.png/422x514bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-c9a6c8e665264fbf.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/52/8b/1a528b94-6305-0a2e-63cb-0565d83417fb/Simulator_Screenshot_-_Apple_Watch_Ultra_3__U002849mm_U0029_-_2026-04-18_at_14.53.37.png/422x514bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-1a52a0656cab3975.webp"
             },
             {
               "kind": "screenshot",
               "device": "watch",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/84/b9/9f84b9fd-4e0c-fdb8-241a-eb6dd58709a7/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-10_at_12.17.09.png/410x502bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-5b3a79b7d448eb8e.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/c2/7c/a8c27cf3-0876-aa7c-5245-7261ca9f41ea/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-10_at_12.17.09.png/410x502bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-d3a53cc51a1b904c.webp"
             },
             {
               "kind": "screenshot",
               "device": "watch",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/07/03/cb070380-6941-8f63-8c5f-f9f934a0e3e9/Simulator_Screenshot_-_Apple_Watch_Ultra_3__U002849mm_U0029_-_2026-04-18_at_14.57.42.png/422x514bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-7c37ae9fb14acdb5.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/8b/1d/4f8b1d83-d86f-28fd-2c1a-a27b85e1c754/Simulator_Screenshot_-_Apple_Watch_Ultra_3__U002849mm_U0029_-_2026-04-18_at_14.57.42.png/422x514bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-969c2f09d6cbe830.webp"
             },
             {
               "kind": "screenshot",
               "device": "watch",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/7d/8d/987d8d65-eb9b-f9ff-3094-9ff5d8dfe7d2/Simulator_Screenshot_-_Apple_Watch_Ultra_3__U002849mm_U0029_-_2026-04-18_at_14.56.05.png/422x514bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-2e2fb3bf0f5edd05.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/80/1a/ca801a7d-ea50-b5b5-3258-05ea06fb21fa/Simulator_Screenshot_-_Apple_Watch_Ultra_3__U002849mm_U0029_-_2026-04-18_at_14.56.05.png/422x514bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-d31231c3f07f0c47.webp"
             },
             {
               "kind": "screenshot",
               "device": "watch",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/cb/b1/86cbb1f1-b559-2eac-e5ac-65634ea275ef/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-18_at_16.52.06.png/410x502bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-490e69e3bf444b92.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/3c/d8/7a3cd82d-0515-680a-6f79-7e783e89aa24/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-18_at_16.52.06.png/410x502bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-71bcf03d091524a7.webp"
             },
             {
               "kind": "screenshot",
               "device": "watch",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/70/2e/c2702ec4-d8d4-f0a2-d5ce-0af85a2ebf54/Simulator_Screenshot_-_Apple_Watch_Ultra_3__U002849mm_U0029_-_2026-04-18_at_14.58.43.png/422x514bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-0c555c735c8dfca7.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/a5/da/dfa5da32-1742-abce-e325-29899df9c748/Simulator_Screenshot_-_Apple_Watch_Ultra_3__U002849mm_U0029_-_2026-04-18_at_14.58.43.png/422x514bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-60f3aa44a5dcf6b6.webp"
             },
             {
               "kind": "screenshot",
               "device": "watch",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/dd/8f/9edd8ffe-01c7-8009-5c44-ac0ba78cefee/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-18_at_16.39.18.png/410x502bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-d7e50c4f60f242e2.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/b0/44/beb0446f-4534-3137-8154-5561c2070100/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-18_at_16.39.18.png/410x502bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-dbfe3c29aec153c7.webp"
             },
             {
               "kind": "screenshot",
               "device": "watch",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/e7/02/29e70299-b2d3-88fe-f039-7193f65f48a4/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-10_at_12.18.21.png/410x502bb.jpg",
-              "path": "assets/store/omnitrix-simulator/screenshot-8481f264a7698724.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/15/fc/7815fcc0-67e4-b6ee-cf7e-030da40e643b/Simulator_Screenshot_-_Apple_Watch_Ultra__U002849mm_U0029_-_2025-06-10_at_12.18.21.png/410x502bb.jpg",
+              "path": "assets/store/omnitrix-simulator/screenshot-d246563231b5ec38.webp"
             },
             {
               "kind": "icon",
-              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/5c/ad/415cadf3-65c4-3d4d-6755-92023b59ff6b/PhoneAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-              "path": "assets/store/omnitrix-simulator/icon-3320c5ec78d88e72.webp"
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/dd/37/b6dd3764-f42e-e538-b741-048008d0ab61/PhoneAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+              "path": "assets/store/omnitrix-simulator/icon-dec64356e009bbb3.webp"
             }
           ]
         },
@@ -1654,7 +1487,7 @@
           "updated": "2026-07-25T14:23:32.000Z",
           "released": "2022-12-31",
           "releaseNotes": "NEW FEATURES:\n\nSECRET PATTERN SYSTEM\n- Hidden easter egg activation: Long press any hero → Pattern mode activated\n- Enter the secret code: Left-Left-Right-Right-Left-Left using crown rotation or swipe\n- Successfully complete pattern → Auto hero selection with epic transformation\n\nREAL LIFE ALIENS\n- Real life aliens transformations with AI",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [
             {
               "id": "86910aba-7c20-4d66-9cfb-5f43d48b30f7",
@@ -1712,7 +1545,7 @@
               "language": "en"
             }
           ],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "icon",
@@ -1823,9 +1656,9 @@
           "updated": "2026-10-19T10:25:12Z",
           "released": "2026-09-18",
           "releaseNotes": "Fix some bugs and improve performance.",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "screenshot",
@@ -1921,13 +1754,13 @@
           "description": "WatchX is a lightweight X (Twitter) client built specifically for Wear OS smartwatches. Read tweets, follow public timelines, track your favorite X accounts, and stay updated with breaking news directly from your wrist without taking out your phone.\n\nWhether you are commuting, working, exercising, traveling, or simply away from your phone, WatchX makes it easy to stay connected to X (formerly Twitter) from your Wear OS smartwatch. Follow public profiles, read tweets, check timelines, and keep up with the latest updates from creators, journalists, developers, sports teams, news outlets, and more.\n\nWATCH X (TWITTER) ON YOUR WEAR OS SMARTWATCH\n\nWatchX brings a fast, clean, and optimized Twitter reading experience to Wear OS devices. Designed specifically for smartwatches, it provides a smooth and responsive interface that makes reading tweets and browsing timelines effortless on your wrist.\n\nWHY CHOOSE WATCHX?\n\nUnlike traditional social media apps that are designed for phones, WatchX is built from the ground up for Wear OS. It focuses on speed, simplicity, readability, and battery efficiency while giving you quick access to the public X (Twitter) content that matters most.\n\nREAD TWEETS DIRECTLY FROM YOUR WRIST\n\nStay connected to your favorite Twitter and X accounts without constantly checking your phone.\n\n• Read tweets from public accounts\n• Follow custom timelines\n• Track multiple users and profiles\n• View the latest posts and updates\n• Stay informed about breaking news and trending topics\n\nNO LOGIN REQUIRED\n\nWatchX is designed with simplicity and privacy in mind.\n\n• No Twitter password required\n• No X account login required\n• No complicated authentication process\n• Quick and secure setup\n\nSimply enter the public usernames you want to follow and start reading updates on your smartwatch.\n\nFAST SETUP\n\nGetting started takes less than a minute:\n\n1. Open WatchX on your Android phone\n2. Enter your public username\n3. Add the X (Twitter) accounts you want to follow\n4. Sync with your Wear OS watch\n5. Enjoy your personalized Twitter feed on your wrist\n\nFEATURES\n\n• X (Twitter) client optimized for Wear OS\n• Read tweets directly on your smartwatch\n• Follow public X and Twitter accounts\n• Personalized timeline experience\n• Smooth scrolling interface\n• Fast content synchronization\n• Lightweight and battery friendly\n• Clean smartwatch-first design\n• Optimized for round and square Wear OS displays\n• Quick access to news, technology, sports, crypto, finance, entertainment, and creator updates\n\nPERFECT FOR\n\n• X (Twitter) users\n• News readers\n• Journalists\n• Developers\n• Tech enthusiasts\n• Crypto followers\n• Sports fans\n• Content creators\n• Wear OS smartwatch owners\n\nDESIGNED FOR WEAR OS\n\nWatchX works seamlessly with modern Wear OS smartwatches and provides a comfortable reading experience on smaller screens. Every part of the interface is optimized for wearable devices, making it easy to browse tweets and timelines with minimal interaction.\n\nSTAY INFORMED ANYWHERE\n\nUse WatchX to monitor breaking news, follow your favorite creators, keep up with technology updates, track sports discussions, read developer posts, and stay connected to the conversations happening on X (Twitter).\n\nIf you have been searching for a Twitter app for Wear OS, an X client for smartwatches, a tweet reader for Wear OS, or a simple way to follow public X accounts on your watch, WatchX is built for you.\n\nDownload WatchX today and experience X (Twitter) on your Wear OS smartwatch.\n\nDISCLAIMER\n\nWatchX is an independent third-party application for Wear OS smartwatches.\n\nWatchX is not affiliated with, endorsed by, sponsored by, authorized by, or associated with X Corp., Twitter, or any of their affiliates. X, Twitter, and all related trademarks are the property of their respective owners.",
           "summary": "Read X (Twitter) posts, timelines and feeds directly on your Wear OS smartwatch.",
           "rating": 3.2,
-          "ratingCount": 61,
+          "ratingCount": 60,
           "installs": "5,000+",
           "version": "1.0.7",
           "updated": "2026-10-25T16:30:29.000Z",
           "released": "2026-05-18",
           "releaseNotes": "Welcome to WatchX\n\nThe ultimate X timeline experience is now on your wrist! \n• Sync your favorite X accounts directly to your Wear OS smartwatch. \n• Read the latest tweets smoothly without ever touching your phone. \n• Manage your following list effortlessly from the mobile app. \n• Enjoy a premium, blazing-fast, and battery-friendly UI.\n\nThank you for joining us on day one! We'd love to hear your feedback. Don't forget to rate us!",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [
             {
               "id": "fe3767c0-9817-481d-b353-29919695dd69",
@@ -1996,7 +1829,7 @@
               "language": "en"
             }
           ],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "icon",
@@ -2113,9 +1946,9 @@
           "updated": "2026-08-01T00:15:48Z",
           "released": "2025-04-23",
           "releaseNotes": "New Update Available!\n\nDiscover brand new areas\nUnlock and use new laser beam variants\nContinue your run after defeat by spending your coins\nVarious improvements and bug fixes\n\nThanks for playing!",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "screenshot",
@@ -2187,7 +2020,7 @@
           "updated": "2026-07-25T14:31:23.000Z",
           "released": "2025-04-22",
           "releaseNotes": "New Update Available!\n\nDiscover brand new areas\nUnlock and use new laser beam variants\nContinue your run after defeat by spending your coins\nVarious improvements and bug fixes\n\nThanks for playing!",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [
             {
               "id": "c8120358-d596-419b-95e7-e4a3270044d3",
@@ -2234,7 +2067,7 @@
               "language": "en"
             }
           ],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "icon",
@@ -2345,9 +2178,9 @@
           "updated": "2026-07-31T12:58:29Z",
           "released": "2025-02-24",
           "releaseNotes": "Relive the classic pixel snake experience—now on your wrist!\n\nSnake Watch Classic brings the timeless fun of retro snake games to your Apple Watch. Navigate your snake, eat the dots, and grow—but be careful not to crash!",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "screenshot",
@@ -2419,9 +2252,9 @@
           "updated": "2026-07-25T14:36:17.000Z",
           "released": "2025-06-26",
           "releaseNotes": "Initial release of Snake Watch Classic for Wear OS.\n\n- Classic retro-style Snake gameplay inspired by Nokia 3310\n- 9 difficulty levels with increasing speed\n- Touch and rotating bezel controls\n- 3 nostalgic color themes (Green, Blue, Grayscale)\n- Option to switch between square or round pixel snake styles\n- Haptic feedback for each pellet eaten\n- No ads, no data collection — 100% offline fun",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "icon",
@@ -2514,9 +2347,9 @@
           "updated": "2026-10-27T22:54:13Z",
           "released": "2025-08-04",
           "releaseNotes": "Fix some bugs and improve performance.",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "screenshot",
@@ -2606,13 +2439,13 @@
           "description": "Get ready to turn your smartwatch into a motion-activated gun simulator!\nFinger Strike GO is a fun and interactive prank game designed exclusively for Wear OS devices. Use your hand like a real weapon — just raise your wrist, make a finger gun gesture, and hear powerful gunshot sound effects instantly.\n\nWhether you're a fan of FPS games or just want to surprise your friends with a cool motion-based toy, Finger Strike GO brings action right to your wrist!\n\n🔫 How it works:\nOpen the app on your smartwatch\n\nHold your hand like a gun\n\nMove your wrist like you're firing\n\nHear realistic gun sounds with every motion!\n\nNo buttons, no ads, no clutter — just smooth and fun interaction!\n\n🎮 Inspired by shooter games, built for fun\nWhile this is not an official FPS app, it is inspired by the thrilling experience of shooter games. Finger Strike GO transforms that excitement into a wearable game experience without using any copyrighted content.\n\nEach sound effect is uniquely designed to mimic the energy of popular action games, making your watch the ultimate wearable toy.\n\n💥 Features\n✅ Realistic gunshot sound effects\n✅ Wrist motion detection\n✅ Haptic feedback (on supported watches)\n✅ No internet required\n✅ Lightweight and battery-friendly\n✅ Easy to use, great for quick fun\n✅ No personal data collected\n✅ Works offline — play anywhere\n\n🎯 Perfect for:\nFPS lovers\n\nGun sound fans\n\nMotion-based games enthusiasts\n\nAnyone who wants to prank their friends\n\nWatch gamers looking for short, fun interactions\n\nWear OS users who want unique games\n\n📱 Compatibility\nThis app is designed only for Wear OS smartwatches. It will not work on phones or tablets. Make sure your watch runs Wear OS and has motion sensors for the best experience.\n\n🔐 Privacy First\nWe respect your privacy. Finger Strike GO does not collect any personal data, display ads, or require any login. The app works fully offline and doesn’t connect to any third-party services.\n\n📢 Disclaimer\nThis is a fan-made parody-style game for entertainment purposes only. The game is intended for prank and entertainment use — no real weapons are involved.",
           "summary": "Finger gun simulator! Strike like a pro using just hand motion on smartwatch.",
           "rating": 2.5,
-          "ratingCount": 206,
+          "ratingCount": 207,
           "installs": "10,000+",
           "version": "3.2",
           "updated": "2026-10-26T16:28:06.000Z",
           "released": "2025-05-29",
           "releaseNotes": "What's New in This Version:\n\n🎮 Weapon Skins & Customization System\n- Unlock stunning weapon skins through our new case opening system\n- Collect and customize your favorite weapons with unique designs\n- Visual weapon showcase with detailed preview screens\n\n💎 Case Opening Feature\n- Purchase case keys to unlock premium weapon skins\n- Exciting animated case opening experience with random weapon drops\n- Collect rare and legendary weapon variants",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [
             {
               "id": "61bff566-b1fd-4485-a01d-90f6f775601e",
@@ -2945,7 +2778,7 @@
               "language": "en"
             }
           ],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "icon",
@@ -3062,7 +2895,7 @@
           "updated": "2026-07-26T10:45:28.000Z",
           "released": "2026-06-15",
           "releaseNotes": "Added support for 12-hour (AM/PM) time format.",
-          "fetchedAt": "2026-12-30T21:27:24.592Z",
+          "fetchedAt": "2026-12-31T11:11:47.779Z",
           "reviews": [
             {
               "id": "4e361703-1f2e-410c-9f93-55e68629dcbb",
@@ -3076,7 +2909,7 @@
               "language": "en"
             }
           ],
-          "reviewsFetchedAt": "2026-12-30T21:27:24.592Z",
+          "reviewsFetchedAt": "2026-12-31T11:11:47.779Z",
           "media": [
             {
               "kind": "icon",
